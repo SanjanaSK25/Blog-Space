@@ -1,0 +1,67 @@
+/* Navbar */
+.brand-gradient {
+    background: #0091ff;
+    background: -webkit-linear-gradient(to top, #0091ff, #32cd4c);
+    background: linear-gradient(to top, #0091ff, #32cd4c);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.custom-nav {
+    backdrop-filter: blur(8px);
+}
+/* Navbar */
+
+
+/* Banner */
+.video-fit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    z-index: -1; 
+}
+
+.border-holder, .main-page-header {
+    position: relative;
+    height: 500px; 
+    overflow: hidden;
+}
+
+nav .form-control {
+    border: 1px solid black;
+}
+
+nav .form-control:focus {
+    border: 1px solid black;
+    box-shadow: 0 0 5px rgba(110, 105, 105, 0.5) !important;
+    outline: none !important;
+}
+/* Banner */
+
+
+/* Subscribe Modal */
+#subscribe-modal .form-control:focus {
+    border: 1px solid black;
+    box-shadow: 0 0 5px rgba(110, 105, 105, 0.5) !important;
+    outline: none !important;
+}
+/* Subscribe Modal */
+
+
+
+.post-loop .form-control:focus {
+    border: 1px solid rgb(187, 181, 181);
+    box-shadow: 0 0 5px rgba(224, 215, 215, 1) !important;
+    outline: none !important;
+}
+
+.main-page-header .form-control:focus {
+    border: 1px solid rgb(187, 181, 181);
+    box-shadow: 0 0 5px rgba(224, 215, 215, 1) !important;
+    outline: none !important;
+}
